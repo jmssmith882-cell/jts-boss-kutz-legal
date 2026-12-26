@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Service — JT's Boss Kutz</title>
+  <style>
+    :root { --bg: #000000; --card: #121212; --line: #2a2a2a; --ink: #f5f5f5; --muted: #a3a3a3; --gold: #d4af37; --blue: #3b82f6; --red: #ef4444; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    .brand { font-size: 28px; font-weight: 900; letter-spacing: 0.04em; margin-bottom: 4px; }
+    .brand .jt { color: var(--blue); }
+    .brand .bk { color: var(--red); }
+    .sub { color: var(--gold); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 28px; }
+    h1 { font-size: 32px; margin: 0 0 8px; }
+    h2 { font-size: 18px; color: var(--gold); margin: 28px 0 8px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 16px 0; }
+    p, li { color: #e5e5e5; font-size: 15px; }
+    ul { padding-left: 20px; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; border-top: 1px solid var(--line); margin-top: 40px; padding-top: 20px; font-size: 14px; }
+    .muted { color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="jt">JT'S</span> <span class="bk">BOSS KUTZ</span></div>
+    <div class="sub">EST 2014 · The proof is in the cut.</div>
+    <h1>Terms of Service</h1>
+    <p class="muted">Last updated: December 26, 2026</p>
+
+    <h2>1. VIP Membership Terms</h2>
+    <ul>
+      <li><strong>Subscription price:</strong> $10.00 per month, billed automatically on a recurring monthly basis through Stripe.</li>
+      <li><strong>Member pricing:</strong> Adult haircut $30 (regularly $40). Haircut &amp; beard $40 (regularly $50).</li>
+      <li><strong>Unlimited visits:</strong> Active, paid VIP members receive unlimited discounted visits while their membership remains active.</li>
+      <li><strong>James Smith exclusivity:</strong> VIP membership discounts apply <strong>exclusively to services performed by James Smith</strong> at 11709 South Farm to Market Road 730, Azle, Texas 76020—not other barbers or locations.</li>
+      <li><strong>Nontransferable:</strong> Memberships are personal to the named member and may not be shared or transferred.</li>
+      <li><strong>No stacking:</strong> Membership discounts cannot be combined with other shop promotions (such as $10 Mondays for new clients or $20 Wednesdays for military and first responders).</li>
+    </ul>
+
+    <h2>2. Payment Verification &amp; Suspension</h2>
+    <p>VIP benefits activate only after Stripe verifies a successful payment. If a recurring payment fails, expires, or is cancelled and the paid period ends, VIP discount eligibility is automatically suspended until payment is recovered and verified.</p>
+
+    <h2>3. Cancellation</h2>
+    <p>You may cancel your subscription at any time in the app under <strong>Account → Cancel membership</strong> or through <strong>Account → Manage billing in Stripe</strong>. Cancellations take effect at the end of the current paid billing period—you retain your VIP benefits until that period expires.</p>
+
+    <h2>4. Shop Hours &amp; Walk-Ins</h2>
+    <div class="card">
+      <p><strong>Monday – Saturday:</strong> 9:30 AM – 7:00 PM<br>
+      <strong>Sunday:</strong> 12:00 PM – 3:00 PM<br>
+      <strong>Walk-ins only. No appointments.</strong></p>
+    </div>
+
+    <h2>5. Redemption Approval</h2>
+    <p>All VIP discount redemptions must be approved and recorded by James Smith or an authorized barber. Customers cannot self-approve redemptions.</p>
+
+    <h2>6. Account Rules</h2>
+    <p>Regular customers may not attempt to access administrative controls or alter payment/membership records. Violation of these terms may result in suspension of VIP privileges or account closure.</p>
+
+    <h2>7. Contact</h2>
+    <p>Questions? Visit our <a href="/support.html">Customer Support page</a>, call <a href="tel:+14694512601">469-451-2601</a>, or email <a href="mailto:jtsbosskutz@gmail.com">jtsbosskutz@gmail.com</a>.</p>
+
+    <nav>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/support.html">Customer Support</a>
+      <a href="/delete-account.html">Account Deletion</a>
+    </nav>
+  </main>
+</body>
+</html>
