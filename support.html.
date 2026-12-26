@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Support — JT's Boss Kutz</title>
+  <style>
+    :root { --bg: #000000; --card: #121212; --line: #2a2a2a; --ink: #f5f5f5; --muted: #a3a3a3; --gold: #d4af37; --blue: #3b82f6; --red: #ef4444; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    main { max-width: 760px; margin: 0 auto; padding: 36px 20px 64px; }
+    .brand { font-size: 28px; font-weight: 900; letter-spacing: 0.04em; margin-bottom: 4px; }
+    .brand .jt { color: var(--blue); }
+    .brand .bk { color: var(--red); }
+    .sub { color: var(--gold); font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 28px; }
+    h1 { font-size: 32px; margin: 0 0 8px; }
+    h2 { font-size: 18px; color: var(--gold); margin: 28px 0 8px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 16px 0; }
+    .btn { display: inline-block; background: var(--gold); color: #000; font-weight: 700; padding: 10px 18px; border-radius: 8px; text-decoration: none; margin: 6px 8px 6px 0; }
+    .btn.secondary { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+    p, li { color: #e5e5e5; font-size: 15px; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav { display: flex; flex-wrap: wrap; gap: 16px; border-top: 1px solid var(--line); margin-top: 40px; padding-top: 20px; font-size: 14px; }
+    .muted { color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="jt">JT'S</span> <span class="bk">BOSS KUTZ</span></div>
+    <div class="sub">EST 2014 · The proof is in the cut.</div>
+    <h1>Customer Support</h1>
+    <p class="muted">Need help with your VIP membership, billing, or account? Reach us directly.</p>
+
+    <div class="card">
+      <h2 style="margin-top:0">Direct Contact</h2>
+      <p><strong>Phone:</strong> <a href="tel:+14694512601">469-451-2601</a><br>
+      <strong>Email:</strong> <a href="mailto:jtsbosskutz@gmail.com">jtsbosskutz@gmail.com</a><br>
+      <strong>Location:</strong> 11709 South Farm to Market Road 730, Azle, Texas 76020</p>
+      <a class="btn" href="tel:+14694512601">Call Shop</a>
+      <a class="btn secondary" href="mailto:jtsbosskutz@gmail.com">Email Support</a>
+      <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=11709+South+Farm+to+Market+Road+730,+Azle,+Texas+76020" target="_blank" rel="noopener">Directions</a>
+    </div>
+
+    <h2>Business Hours</h2>
+    <div class="card">
+      <p><strong>Monday – Saturday:</strong> 9:30 AM – 7:00 PM<br>
+      <strong>Sunday:</strong> 12:00 PM – 3:00 PM<br>
+      <strong>Walk-ins only. No appointments.</strong></p>
+    </div>
+
+    <h2>Common Questions</h2>
+    <ul>
+      <li><strong>VIP billing &amp; cancellations:</strong> Open the app, go to <strong>Account</strong>, and tap <strong>Manage billing in Stripe</strong> to update your card or view invoices, or tap <strong>Cancel membership</strong> to stop renewing at the end of your current paid period.</li>
+      <li><strong>VIP eligibility:</strong> Discounts apply exclusively to services performed by James Smith at our Azle location ($30 adult haircut, $40 haircut &amp; beard).</li>
+      <li><strong>Delete your account:</strong> Use <strong>Account → Delete account</strong> in the app or visit our <a href="delete-account.html">Account Deletion page</a>.</li>
+    </ul>
+
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="support.html">Customer Support</a>
+      <a href="delete-account.html">Account Deletion</a>
+    </nav>
+  </main>
+</body>
+</html>
